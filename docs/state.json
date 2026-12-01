@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-01T03:14:26+00:00",
+ "generated_at_utc": "2026-12-01T03:44:02+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.7517,
-  "as_of": "2026-12-01T03:14:00+00:00",
+  "as_of": "2026-12-01T03:43:28+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -59,7 +59,7 @@
      "qty": 123.0,
      "price": 361.08,
      "ccy": "USD",
-     "price_asof": "2026-12-01T03:14:00+00:00",
+     "price_asof": "2026-12-01T03:43:28+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7517,
      "value_sar": 166623.65
@@ -70,7 +70,7 @@
      "qty": 52.0,
      "price": 100.71,
      "ccy": "USD",
-     "price_asof": "2026-12-01T03:14:00+00:00",
+     "price_asof": "2026-12-01T03:43:28+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7517,
      "value_sar": 19647.35
@@ -97,7 +97,7 @@
      "qty": 61.0,
      "price": 361.08,
      "ccy": "USD",
-     "price_asof": "2026-12-01T03:14:00+00:00",
+     "price_asof": "2026-12-01T03:43:28+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7517,
      "value_sar": 82634.49
@@ -108,7 +108,7 @@
      "qty": 26.0,
      "price": 100.71,
      "ccy": "USD",
-     "price_asof": "2026-12-01T03:14:00+00:00",
+     "price_asof": "2026-12-01T03:43:28+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7517,
      "value_sar": 9823.68
@@ -135,7 +135,7 @@
      "qty": 110.0,
      "price": 361.08,
      "ccy": "USD",
-     "price_asof": "2026-12-01T03:14:00+00:00",
+     "price_asof": "2026-12-01T03:43:28+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7517,
      "value_sar": 149013.02
@@ -146,7 +146,7 @@
      "qty": 52.0,
      "price": 100.71,
      "ccy": "USD",
-     "price_asof": "2026-12-01T03:14:00+00:00",
+     "price_asof": "2026-12-01T03:43:28+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7517,
      "value_sar": 19647.35
