@@ -1,82 +1,82 @@
 {
- "generated_at_utc": "2026-12-02T11:42:09+00:00",
+ "generated_at_utc": "2026-12-03T02:06:34+00:00",
  "latest": {
   "VTI": {
-   "date": "2026-12-01",
-   "open": "362.68",
-   "close": "364.3499",
+   "date": "2026-12-02",
+   "open": "363.99",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "ITOT": {
-   "date": "2026-12-01",
-   "open": "160.74",
-   "close": "161.499",
+   "date": "2026-12-02",
+   "open": "161.36",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "VOO": {
-   "date": "2026-12-01",
-   "open": "676.179",
-   "close": "679.25",
+   "date": "2026-12-02",
+   "open": "678.33",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "IVV": {
-   "date": "2026-12-01",
-   "open": "738.9",
-   "close": "742.23",
+   "date": "2026-12-02",
+   "open": "741.26",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "SPYM": {
-   "date": "2026-12-01",
-   "open": "86.58",
-   "close": "86.9776",
+   "date": "2026-12-02",
+   "open": "86.85",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "SCHB": {
-   "date": "2026-12-01",
-   "open": "28.33",
-   "close": "28.475",
+   "date": "2026-12-02",
+   "open": "28.44",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "SGOV": {
-   "date": "2026-12-01",
-   "open": "100.41",
-   "close": "100.4176",
+   "date": "2026-12-02",
+   "open": "100.42",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "BIL": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "open": "91.39",
-   "close": "91.385",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "USFR": {
-   "date": "2026-12-01",
-   "open": "50.4",
-   "close": "50.395",
+   "date": "2026-12-02",
+   "open": "50.41",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "SHV": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "open": "110.01",
-   "close": "109.9903",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "KSA": {
-   "date": "2026-12-01",
-   "open": "35.5",
-   "close": "35.535",
+   "date": "2026-12-02",
+   "open": "35.71",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "9412.SR": {
    "date": "2026-12-02",
@@ -177,11 +177,11 @@
    "fetched_at_utc": "2026-12-02T11:21:13+00:00"
   },
   "SAR=X": {
-   "date": "2026-12-02",
-   "open": "3.753",
-   "close": "3.7529",
+   "date": "2026-12-03",
+   "open": "3.7525",
+   "close": "3.7525",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-02T11:21:13+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "BZ=F": {
    "date": "2026-12-02",
@@ -198,60 +198,60 @@
    "fetched_at_utc": "2026-12-02T11:21:13+00:00"
   },
   "^TNX": {
-   "date": "2026-12-01",
-   "open": "5.004",
-   "close": "5.054",
+   "date": "2026-12-02",
+   "open": "5.048",
+   "close": "5.076",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "^IRX": {
-   "date": "2026-12-01",
-   "open": "4.207",
-   "close": "4.207",
+   "date": "2026-12-02",
+   "open": "4.21",
+   "close": "4.215",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "MSFT": {
-   "date": "2026-12-01",
-   "open": "484.4225",
-   "close": "475.405",
+   "date": "2026-12-02",
+   "open": "475.95",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "V": {
-   "date": "2026-12-01",
-   "open": "429.24",
-   "close": "425.445",
+   "date": "2026-12-02",
+   "open": "428.33",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "ISRG": {
-   "date": "2026-12-01",
-   "open": "427.9",
-   "close": "416.45",
+   "date": "2026-12-02",
+   "open": "419.45",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "COST": {
-   "date": "2026-12-01",
-   "open": "1075.998",
-   "close": "1076.55",
+   "date": "2026-12-02",
+   "open": "1081.0",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "NVDA": {
-   "date": "2026-12-01",
-   "open": "157.1",
-   "close": "156.7",
+   "date": "2026-12-02",
+   "open": "153.07",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "LLY": {
-   "date": "2026-12-01",
-   "open": "1401.9301",
-   "close": "1378.38",
+   "date": "2026-12-02",
+   "open": "1390.8",
+   "close": "nan",
    "source": "yahoo",
-   "fetched_at_utc": "2026-12-01T20:56:28+00:00"
+   "fetched_at_utc": "2026-12-03T02:06:34+00:00"
   },
   "UST3M": {
    "date": "2026-11-30",
