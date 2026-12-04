@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-04T04:11:05+00:00",
+ "generated_at_utc": "2026-12-04T08:54:59+00:00",
  "start_capital_sar": 200000,
  "fx": {
-  "rate": 3.7532,
-  "as_of": "2026-12-04T04:10:48+00:00",
+  "rate": 3.7533,
+  "as_of": "2026-12-04T08:54:47+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -46,12 +46,12 @@
   },
   "B": {
    "label": "Bogle Immediate",
-   "total_sar": 192605.97,
+   "total_sar": 192610.98,
    "cash_sar": 4563.56,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -7394.03,
-   "return_pct": -3.697,
+   "pnl_sar": -7389.02,
+   "return_pct": -3.695,
    "holdings": [
     {
      "ticker": "VTI",
@@ -59,10 +59,10 @@
      "qty": 123.0,
      "price": 364.87,
      "ccy": "USD",
-     "price_asof": "2026-12-04T04:10:48+00:00",
+     "price_asof": "2026-12-04T08:54:47+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
-     "fx": 3.7532,
-     "value_sar": 168439.9
+     "fx": 3.7533,
+     "value_sar": 168444.39
     },
     {
      "ticker": "SGOV",
@@ -70,10 +70,10 @@
      "qty": 52.0,
      "price": 100.44,
      "ccy": "USD",
-     "price_asof": "2026-12-04T04:10:48+00:00",
+     "price_asof": "2026-12-04T08:54:47+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
-     "fx": 3.7532,
-     "value_sar": 19602.51
+     "fx": 3.7533,
+     "value_sar": 19603.04
     }
    ],
    "weights": {
@@ -84,12 +84,12 @@
   },
   "C": {
    "label": "Bogle Phased",
-   "total_sar": 196319.73,
+   "total_sar": 196322.22,
    "cash_sar": 102983.24,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -3680.27,
-   "return_pct": -1.84,
+   "pnl_sar": -3677.78,
+   "return_pct": -1.839,
    "holdings": [
     {
      "ticker": "VTI",
@@ -97,10 +97,10 @@
      "qty": 61.0,
      "price": 364.87,
      "ccy": "USD",
-     "price_asof": "2026-12-04T04:10:48+00:00",
+     "price_asof": "2026-12-04T08:54:47+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
-     "fx": 3.7532,
-     "value_sar": 83535.24
+     "fx": 3.7533,
+     "value_sar": 83537.46
     },
     {
      "ticker": "SGOV",
@@ -108,10 +108,10 @@
      "qty": 26.0,
      "price": 100.44,
      "ccy": "USD",
-     "price_asof": "2026-12-04T04:10:48+00:00",
+     "price_asof": "2026-12-04T08:54:47+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
-     "fx": 3.7532,
-     "value_sar": 9801.26
+     "fx": 3.7533,
+     "value_sar": 9801.52
     }
    ],
    "weights": {
@@ -122,12 +122,12 @@
   },
   "D": {
    "label": "Bogle-Plus Agent",
-   "total_sar": 193376.63,
+   "total_sar": 193381.17,
    "cash_sar": 23136.81,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -6623.37,
-   "return_pct": -3.312,
+   "pnl_sar": -6618.83,
+   "return_pct": -3.309,
    "holdings": [
     {
      "ticker": "VTI",
@@ -135,10 +135,10 @@
      "qty": 110.0,
      "price": 364.87,
      "ccy": "USD",
-     "price_asof": "2026-12-04T04:10:48+00:00",
+     "price_asof": "2026-12-04T08:54:47+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
-     "fx": 3.7532,
-     "value_sar": 150637.31
+     "fx": 3.7533,
+     "value_sar": 150641.32
     },
     {
      "ticker": "SGOV",
@@ -146,10 +146,10 @@
      "qty": 52.0,
      "price": 100.44,
      "ccy": "USD",
-     "price_asof": "2026-12-04T04:10:48+00:00",
+     "price_asof": "2026-12-04T08:54:47+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
-     "fx": 3.7532,
-     "value_sar": 19602.51
+     "fx": 3.7533,
+     "value_sar": 19603.04
     }
    ],
    "weights": {
@@ -1461,7 +1461,7 @@
   "2280.SR": "2026-12-03",
   "4190.SR": "2026-12-03",
   "SAR=X": "2026-12-04",
-  "BZ=F": "2026-12-03",
+  "BZ=F": "2026-12-04",
   "CL=F": "2026-12-04",
   "^TNX": "2026-12-03",
   "^IRX": "2026-12-03",
