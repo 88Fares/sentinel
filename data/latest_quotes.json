@@ -1,45 +1,45 @@
 {
- "generated_at_utc": "2026-12-05T11:51:24+00:00",
+ "generated_at_utc": "2026-12-05T20:56:17+00:00",
  "quotes": {
   "VTI": {
    "price": 359.9,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 364.68
   },
   "SGOV": {
    "price": 100.47,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 100.44
   },
   "SAR=X": {
    "price": 3.6378,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 3.752000093460083
   },
   "9412.SR": {
    "price": 8.96,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 8.930000305175781
   },
   "9413.SR": {
    "price": 9.48,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 9.489999771118164
   },
   "^TASI.SR": {
    "price": 10223.7598,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 10194.400390625
   },
   "BZ=F": {
    "price": 91.63,
-   "as_of_utc": "2026-12-05T11:51:24+00:00",
+   "as_of_utc": "2026-12-05T20:56:17+00:00",
    "source": "yahoo fast_info (delayed)",
    "prev_close": 89.3499984741211
   }
