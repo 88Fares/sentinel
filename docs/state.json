@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-07T13:13:55+00:00",
+ "generated_at_utc": "2026-12-08T02:37:38+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.7542,
-  "as_of": "2026-12-07T13:13:43+00:00",
+  "as_of": "2026-12-08T02:37:31+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -46,23 +46,23 @@
   },
   "B": {
    "label": "Bogle Immediate",
-   "total_sar": 190366.95,
+   "total_sar": 188612.24,
    "cash_sar": 4563.56,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -9633.05,
-   "return_pct": -4.817,
+   "pnl_sar": -11387.76,
+   "return_pct": -5.694,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 123.0,
-     "price": 359.9,
+     "price": 356.1,
      "ccy": "USD",
-     "price_asof": "2026-12-07T13:13:43+00:00",
+     "price_asof": "2026-12-08T02:37:31+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 166189.8
+     "value_sar": 164435.09
     },
     {
      "ticker": "SGOV",
@@ -70,37 +70,37 @@
      "qty": 52.0,
      "price": 100.47,
      "ccy": "USD",
-     "price_asof": "2026-12-07T13:13:43+00:00",
+     "price_asof": "2026-12-08T02:37:31+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
      "value_sar": 19613.59
     }
    ],
    "weights": {
-    "VTI": 0.873,
-    "SGOV": 0.103,
-    "CASH": 0.024
+    "VTI": 0.8718,
+    "SGOV": 0.104,
+    "CASH": 0.0242
    }
   },
   "C": {
    "label": "Bogle Phased",
-   "total_sar": 195209.37,
+   "total_sar": 194339.14,
    "cash_sar": 102983.24,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -4790.63,
-   "return_pct": -2.395,
+   "pnl_sar": -5660.86,
+   "return_pct": -2.83,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 61.0,
-     "price": 359.9,
+     "price": 356.1,
      "ccy": "USD",
-     "price_asof": "2026-12-07T13:13:43+00:00",
+     "price_asof": "2026-12-08T02:37:31+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 82419.33
+     "value_sar": 81549.11
     },
     {
      "ticker": "SGOV",
@@ -108,37 +108,37 @@
      "qty": 26.0,
      "price": 100.47,
      "ccy": "USD",
-     "price_asof": "2026-12-07T13:13:43+00:00",
+     "price_asof": "2026-12-08T02:37:31+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
      "value_sar": 9806.8
     }
    ],
    "weights": {
-    "VTI": 0.4222,
-    "SGOV": 0.0502,
-    "CASH": 0.5276
+    "VTI": 0.4196,
+    "SGOV": 0.0505,
+    "CASH": 0.5299
    }
   },
   "D": {
    "label": "Bogle-Plus Agent",
-   "total_sar": 191375.43,
+   "total_sar": 189806.17,
    "cash_sar": 23136.81,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -8624.57,
-   "return_pct": -4.312,
+   "pnl_sar": -10193.83,
+   "return_pct": -5.097,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 110.0,
-     "price": 359.9,
+     "price": 356.1,
      "ccy": "USD",
-     "price_asof": "2026-12-07T13:13:43+00:00",
+     "price_asof": "2026-12-08T02:37:31+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 148625.02
+     "value_sar": 147055.77
     },
     {
      "ticker": "SGOV",
@@ -146,16 +146,16 @@
      "qty": 52.0,
      "price": 100.47,
      "ccy": "USD",
-     "price_asof": "2026-12-07T13:13:43+00:00",
+     "price_asof": "2026-12-08T02:37:31+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
      "value_sar": 19613.59
     }
    ],
    "weights": {
-    "VTI": 0.7766,
-    "SGOV": 0.1025,
-    "CASH": 0.1209
+    "VTI": 0.7748,
+    "SGOV": 0.1033,
+    "CASH": 0.1219
    }
   }
  },
@@ -484,6 +484,10 @@
    {
     "date": "2026-12-07",
     "total_sar": 200000
+   },
+   {
+    "date": "2026-12-08",
+    "total_sar": 200000
    }
   ],
   "B": [
@@ -809,7 +813,11 @@
    },
    {
     "date": "2026-12-07",
-    "total_sar": 190378.85
+    "total_sar": 188612.24
+   },
+   {
+    "date": "2026-12-08",
+    "total_sar": 188612.24
    }
   ],
   "C": [
@@ -1135,7 +1143,11 @@
    },
    {
     "date": "2026-12-07",
-    "total_sar": 195215.26
+    "total_sar": 194339.14
+   },
+   {
+    "date": "2026-12-08",
+    "total_sar": 194339.14
    }
   ],
   "D": [
@@ -1461,23 +1473,27 @@
    },
    {
     "date": "2026-12-07",
-    "total_sar": 191385.86
+    "total_sar": 189806.17
+   },
+   {
+    "date": "2026-12-08",
+    "total_sar": 189806.17
    }
   ]
  },
  "pending_orders": [],
  "data_freshness": {
-  "VTI": "2026-12-04",
-  "ITOT": "2026-12-04",
-  "VOO": "2026-12-04",
-  "IVV": "2026-12-04",
-  "SPYM": "2026-12-04",
-  "SCHB": "2026-12-04",
-  "SGOV": "2026-12-04",
-  "BIL": "2026-12-04",
-  "USFR": "2026-12-04",
-  "SHV": "2026-12-04",
-  "KSA": "2026-12-04",
+  "VTI": "2026-12-07",
+  "ITOT": "2026-12-07",
+  "VOO": "2026-12-07",
+  "IVV": "2026-12-07",
+  "SPYM": "2026-12-07",
+  "SCHB": "2026-12-07",
+  "SGOV": "2026-12-07",
+  "BIL": "2026-12-07",
+  "USFR": "2026-12-07",
+  "SHV": "2026-12-07",
+  "KSA": "2026-12-07",
   "9412.SR": "2026-12-07",
   "9413.SR": "2026-12-07",
   "9400.SR": "2026-12-07",
@@ -1492,19 +1508,19 @@
   "4013.SR": "2026-12-07",
   "2280.SR": "2026-12-07",
   "4190.SR": "2026-12-07",
-  "SAR=X": "2026-12-07",
+  "SAR=X": "2026-12-08",
   "BZ=F": "2026-12-07",
   "CL=F": "2026-12-07",
-  "^TNX": "2026-12-04",
-  "^IRX": "2026-12-04",
-  "MSFT": "2026-12-04",
-  "V": "2026-12-04",
-  "ISRG": "2026-12-04",
-  "COST": "2026-12-04",
-  "NVDA": "2026-12-04",
-  "LLY": "2026-12-04",
-  "UST3M": "2026-12-03",
-  "UST2Y": "2026-12-03",
-  "UST10Y": "2026-12-03"
+  "^TNX": "2026-12-07",
+  "^IRX": "2026-12-07",
+  "MSFT": "2026-12-07",
+  "V": "2026-12-07",
+  "ISRG": "2026-12-07",
+  "COST": "2026-12-07",
+  "NVDA": "2026-12-07",
+  "LLY": "2026-12-07",
+  "UST3M": "2026-12-07",
+  "UST2Y": "2026-12-07",
+  "UST10Y": "2026-12-07"
  }
 }
