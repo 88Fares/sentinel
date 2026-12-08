@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-08T14:18:57+00:00",
+ "generated_at_utc": "2026-12-08T23:48:06+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.7542,
-  "as_of": "2026-12-08T14:18:41+00:00",
+  "as_of": "2026-12-08T23:47:58+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -46,116 +46,116 @@
   },
   "B": {
    "label": "Bogle Immediate",
-   "total_sar": 188612.24,
+   "total_sar": 189382.68,
    "cash_sar": 4563.56,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -11387.76,
-   "return_pct": -5.694,
+   "pnl_sar": -10617.32,
+   "return_pct": -5.309,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 123.0,
-     "price": 356.1,
+     "price": 357.76,
      "ccy": "USD",
-     "price_asof": "2026-12-08T14:18:41+00:00",
+     "price_asof": "2026-12-08T23:47:58+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 164435.09
+     "value_sar": 165201.62
     },
     {
      "ticker": "SGOV",
      "name": "iShares 0-3 Month Treasury Bond ETF",
      "qty": 52.0,
-     "price": 100.47,
+     "price": 100.49,
      "ccy": "USD",
-     "price_asof": "2026-12-08T14:18:41+00:00",
+     "price_asof": "2026-12-08T23:47:58+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 19613.59
+     "value_sar": 19617.5
     }
    ],
    "weights": {
-    "VTI": 0.8718,
-    "SGOV": 0.104,
-    "CASH": 0.0242
+    "VTI": 0.8723,
+    "SGOV": 0.1036,
+    "CASH": 0.0241
    }
   },
   "C": {
    "label": "Bogle Phased",
-   "total_sar": 194339.14,
+   "total_sar": 194721.25,
    "cash_sar": 102983.24,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -5660.86,
-   "return_pct": -2.83,
+   "pnl_sar": -5278.75,
+   "return_pct": -2.639,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 61.0,
-     "price": 356.1,
+     "price": 357.76,
      "ccy": "USD",
-     "price_asof": "2026-12-08T14:18:41+00:00",
+     "price_asof": "2026-12-08T23:47:58+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 81549.11
+     "value_sar": 81929.26
     },
     {
      "ticker": "SGOV",
      "name": "iShares 0-3 Month Treasury Bond ETF",
      "qty": 26.0,
-     "price": 100.47,
+     "price": 100.49,
      "ccy": "USD",
-     "price_asof": "2026-12-08T14:18:41+00:00",
+     "price_asof": "2026-12-08T23:47:58+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 9806.8
+     "value_sar": 9808.75
     }
    ],
    "weights": {
-    "VTI": 0.4196,
-    "SGOV": 0.0505,
-    "CASH": 0.5299
+    "VTI": 0.4208,
+    "SGOV": 0.0504,
+    "CASH": 0.5289
    }
   },
   "D": {
    "label": "Bogle-Plus Agent",
-   "total_sar": 189806.17,
+   "total_sar": 190495.59,
    "cash_sar": 23136.81,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -10193.83,
-   "return_pct": -5.097,
+   "pnl_sar": -9504.41,
+   "return_pct": -4.752,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 110.0,
-     "price": 356.1,
+     "price": 357.76,
      "ccy": "USD",
-     "price_asof": "2026-12-08T14:18:41+00:00",
+     "price_asof": "2026-12-08T23:47:58+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 147055.77
+     "value_sar": 147741.29
     },
     {
      "ticker": "SGOV",
      "name": "iShares 0-3 Month Treasury Bond ETF",
      "qty": 52.0,
-     "price": 100.47,
+     "price": 100.49,
      "ccy": "USD",
-     "price_asof": "2026-12-08T14:18:41+00:00",
+     "price_asof": "2026-12-08T23:47:58+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7542,
-     "value_sar": 19613.59
+     "value_sar": 19617.5
     }
    ],
    "weights": {
-    "VTI": 0.7748,
-    "SGOV": 0.1033,
-    "CASH": 0.1219
+    "VTI": 0.7756,
+    "SGOV": 0.103,
+    "CASH": 0.1215
    }
   }
  },
@@ -817,7 +817,7 @@
    },
    {
     "date": "2026-12-08",
-    "total_sar": 188612.24
+    "total_sar": 189382.68
    }
   ],
   "C": [
@@ -1147,7 +1147,7 @@
    },
    {
     "date": "2026-12-08",
-    "total_sar": 194339.14
+    "total_sar": 194721.25
    }
   ],
   "D": [
@@ -1477,23 +1477,23 @@
    },
    {
     "date": "2026-12-08",
-    "total_sar": 189806.17
+    "total_sar": 190495.59
    }
   ]
  },
  "pending_orders": [],
  "data_freshness": {
-  "VTI": "2026-12-07",
-  "ITOT": "2026-12-07",
-  "VOO": "2026-12-07",
-  "IVV": "2026-12-07",
-  "SPYM": "2026-12-07",
-  "SCHB": "2026-12-07",
-  "SGOV": "2026-12-07",
-  "BIL": "2026-12-07",
-  "USFR": "2026-12-07",
-  "SHV": "2026-12-07",
-  "KSA": "2026-12-07",
+  "VTI": "2026-12-08",
+  "ITOT": "2026-12-08",
+  "VOO": "2026-12-08",
+  "IVV": "2026-12-08",
+  "SPYM": "2026-12-08",
+  "SCHB": "2026-12-08",
+  "SGOV": "2026-12-08",
+  "BIL": "2026-12-08",
+  "USFR": "2026-12-08",
+  "SHV": "2026-12-08",
+  "KSA": "2026-12-08",
   "9412.SR": "2026-12-08",
   "9413.SR": "2026-12-08",
   "9400.SR": "2026-12-08",
@@ -1513,14 +1513,14 @@
   "CL=F": "2026-12-08",
   "^TNX": "2026-12-08",
   "^IRX": "2026-12-08",
-  "MSFT": "2026-12-07",
-  "V": "2026-12-07",
-  "ISRG": "2026-12-07",
-  "COST": "2026-12-07",
-  "NVDA": "2026-12-07",
-  "LLY": "2026-12-07",
-  "UST3M": "2026-12-07",
-  "UST2Y": "2026-12-07",
-  "UST10Y": "2026-12-07"
+  "MSFT": "2026-12-08",
+  "V": "2026-12-08",
+  "ISRG": "2026-12-08",
+  "COST": "2026-12-08",
+  "NVDA": "2026-12-08",
+  "LLY": "2026-12-08",
+  "UST3M": "2026-12-08",
+  "UST2Y": "2026-12-08",
+  "UST10Y": "2026-12-08"
  }
 }
