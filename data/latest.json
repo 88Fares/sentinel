@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18T18:01:38+00:00",
+ "generated_at_utc": "2026-12-18T22:21:02+00:00",
  "latest": {
   "VTI": {
    "date": "2026-12-18",
@@ -254,25 +254,25 @@
    "fetched_at_utc": "2026-12-18T17:54:16+00:00"
   },
   "UST3M": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "open": "",
-   "close": "4.40",
+   "close": "4.42",
    "source": "us_treasury",
-   "fetched_at_utc": "2026-12-17T22:23:54+00:00"
+   "fetched_at_utc": "2026-12-18T22:21:02+00:00"
   },
   "UST2Y": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "open": "",
    "close": "4.81",
    "source": "us_treasury",
-   "fetched_at_utc": "2026-12-17T22:23:54+00:00"
+   "fetched_at_utc": "2026-12-18T22:21:02+00:00"
   },
   "UST10Y": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "open": "",
-   "close": "4.99",
+   "close": "4.98",
    "source": "us_treasury",
-   "fetched_at_utc": "2026-12-17T22:23:54+00:00"
+   "fetched_at_utc": "2026-12-18T22:21:02+00:00"
   }
  }
 }
