@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-18T22:21:15+00:00",
+ "generated_at_utc": "2026-12-19T09:07:24+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.7505,
-  "as_of": "2026-12-18T22:21:02+00:00",
+  "as_of": "2026-12-19T09:07:12+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -59,7 +59,7 @@
      "qty": 123.0,
      "price": 359.8,
      "ccy": "USD",
-     "price_asof": "2026-12-18T22:21:02+00:00",
+     "price_asof": "2026-12-19T09:07:12+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7505,
      "value_sar": 165979.88
@@ -70,7 +70,7 @@
      "qty": 52.0,
      "price": 100.29,
      "ccy": "USD",
-     "price_asof": "2026-12-18T22:21:02+00:00",
+     "price_asof": "2026-12-19T09:07:12+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7505,
      "value_sar": 19559.16
@@ -97,7 +97,7 @@
      "qty": 61.0,
      "price": 359.8,
      "ccy": "USD",
-     "price_asof": "2026-12-18T22:21:02+00:00",
+     "price_asof": "2026-12-19T09:07:12+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7505,
      "value_sar": 82315.22
@@ -108,7 +108,7 @@
      "qty": 26.0,
      "price": 100.29,
      "ccy": "USD",
-     "price_asof": "2026-12-18T22:21:02+00:00",
+     "price_asof": "2026-12-19T09:07:12+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7505,
      "value_sar": 9779.58
@@ -135,7 +135,7 @@
      "qty": 110.0,
      "price": 359.8,
      "ccy": "USD",
-     "price_asof": "2026-12-18T22:21:02+00:00",
+     "price_asof": "2026-12-19T09:07:12+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7505,
      "value_sar": 148437.29
@@ -146,7 +146,7 @@
      "qty": 52.0,
      "price": 100.29,
      "ccy": "USD",
-     "price_asof": "2026-12-18T22:21:02+00:00",
+     "price_asof": "2026-12-19T09:07:12+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7505,
      "value_sar": 19559.16
@@ -524,6 +524,10 @@
    {
     "date": "2026-12-18",
     "total_sar": 200000
+   },
+   {
+    "date": "2026-12-19",
+    "total_sar": 200000
    }
   ],
   "B": [
@@ -890,6 +894,10 @@
    {
     "date": "2026-12-18",
     "total_sar": 189769.08
+   },
+   {
+    "date": "2026-12-19",
+    "total_sar": 189734.52
    }
   ],
   "C": [
@@ -1256,6 +1264,10 @@
    {
     "date": "2026-12-18",
     "total_sar": 194912.66
+   },
+   {
+    "date": "2026-12-19",
+    "total_sar": 194895.51
    }
   ],
   "D": [
@@ -1622,6 +1634,10 @@
    {
     "date": "2026-12-18",
     "total_sar": 190835.48
+   },
+   {
+    "date": "2026-12-19",
+    "total_sar": 190804.19
    }
   ]
  },
@@ -1652,7 +1668,7 @@
   "4013.SR": "2026-12-17",
   "2280.SR": "2026-12-17",
   "4190.SR": "2026-12-17",
-  "SAR=X": "2026-12-18",
+  "SAR=X": "2026-12-19",
   "BZ=F": "2026-12-18",
   "CL=F": "2026-12-18",
   "^TNX": "2026-12-18",
