@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-22T19:39:43+00:00",
+ "generated_at_utc": "2026-12-22T19:52:05+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.7506,
-  "as_of": "2026-12-22T19:39:37+00:00",
+  "as_of": "2026-12-22T19:51:53+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -46,116 +46,116 @@
   },
   "B": {
    "label": "Bogle Immediate",
-   "total_sar": 189631.04,
+   "total_sar": 189541.14,
    "cash_sar": 4563.56,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -10368.96,
-   "return_pct": -5.184,
+   "pnl_sar": -10458.86,
+   "return_pct": -5.229,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 123.0,
-     "price": 358.76,
+     "price": 358.568,
      "ccy": "USD",
-     "price_asof": "2026-12-22T19:39:37+00:00",
+     "price_asof": "2026-12-22T19:51:53+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7506,
-     "value_sar": 165504.53
+     "value_sar": 165415.95
     },
     {
      "ticker": "SGOV",
      "name": "iShares 0-3 Month Treasury Bond ETF",
      "qty": 52.0,
-     "price": 100.3068,
+     "price": 100.3,
      "ccy": "USD",
-     "price_asof": "2026-12-22T19:39:37+00:00",
+     "price_asof": "2026-12-22T19:51:53+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7506,
-     "value_sar": 19562.96
+     "value_sar": 19561.63
     }
    ],
    "weights": {
-    "VTI": 0.8728,
+    "VTI": 0.8727,
     "SGOV": 0.1032,
     "CASH": 0.0241
    }
   },
   "C": {
    "label": "Bogle Phased",
-   "total_sar": 194844.2,
+   "total_sar": 194799.61,
    "cash_sar": 102983.24,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -5155.8,
-   "return_pct": -2.578,
+   "pnl_sar": -5200.39,
+   "return_pct": -2.6,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 61.0,
-     "price": 358.76,
+     "price": 358.568,
      "ccy": "USD",
-     "price_asof": "2026-12-22T19:39:37+00:00",
+     "price_asof": "2026-12-22T19:51:53+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7506,
-     "value_sar": 82079.48
+     "value_sar": 82035.55
     },
     {
      "ticker": "SGOV",
      "name": "iShares 0-3 Month Treasury Bond ETF",
      "qty": 26.0,
-     "price": 100.3068,
+     "price": 100.3,
      "ccy": "USD",
-     "price_asof": "2026-12-22T19:39:37+00:00",
+     "price_asof": "2026-12-22T19:51:53+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7506,
-     "value_sar": 9781.48
+     "value_sar": 9780.81
     }
    ],
    "weights": {
-    "VTI": 0.4213,
+    "VTI": 0.4211,
     "SGOV": 0.0502,
-    "CASH": 0.5285
+    "CASH": 0.5287
    }
   },
   "D": {
    "label": "Bogle-Plus Agent",
-   "total_sar": 190711.94,
+   "total_sar": 190631.4,
    "cash_sar": 23136.81,
    "contributions_sar": 0,
    "net_invested_sar": 200000,
-   "pnl_sar": -9288.06,
-   "return_pct": -4.644,
+   "pnl_sar": -9368.6,
+   "return_pct": -4.684,
    "holdings": [
     {
      "ticker": "VTI",
      "name": "Vanguard Morningstar Total Stock Market ETF",
      "qty": 110.0,
-     "price": 358.76,
+     "price": 358.568,
      "ccy": "USD",
-     "price_asof": "2026-12-22T19:39:37+00:00",
+     "price_asof": "2026-12-22T19:51:53+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7506,
-     "value_sar": 148012.18
+     "value_sar": 147932.97
     },
     {
      "ticker": "SGOV",
      "name": "iShares 0-3 Month Treasury Bond ETF",
      "qty": 52.0,
-     "price": 100.3068,
+     "price": 100.3,
      "ccy": "USD",
-     "price_asof": "2026-12-22T19:39:37+00:00",
+     "price_asof": "2026-12-22T19:51:53+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7506,
-     "value_sar": 19562.96
+     "value_sar": 19561.63
     }
    ],
    "weights": {
-    "VTI": 0.7761,
+    "VTI": 0.776,
     "SGOV": 0.1026,
-    "CASH": 0.1213
+    "CASH": 0.1214
    }
   }
  },
