@@ -1,9 +1,9 @@
 {
- "generated_at_utc": "2026-12-24T19:28:19+00:00",
+ "generated_at_utc": "2026-12-24T23:44:25+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.7515,
-  "as_of": "2026-12-24T19:28:07+00:00",
+  "as_of": "2026-12-24T23:44:10+00:00",
   "source": "delayed quote (yahoo fast_info (delayed))"
  },
  "labels": {
@@ -59,7 +59,7 @@
      "qty": 123.0,
      "price": 364.72,
      "ccy": "USD",
-     "price_asof": "2026-12-24T19:28:07+00:00",
+     "price_asof": "2026-12-24T23:44:10+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7515,
      "value_sar": 168294.39
@@ -70,7 +70,7 @@
      "qty": 52.0,
      "price": 100.37,
      "ccy": "USD",
-     "price_asof": "2026-12-24T19:28:07+00:00",
+     "price_asof": "2026-12-24T23:44:10+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7515,
      "value_sar": 19579.98
@@ -97,7 +97,7 @@
      "qty": 61.0,
      "price": 364.72,
      "ccy": "USD",
-     "price_asof": "2026-12-24T19:28:07+00:00",
+     "price_asof": "2026-12-24T23:44:10+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7515,
      "value_sar": 83463.07
@@ -108,7 +108,7 @@
      "qty": 26.0,
      "price": 100.37,
      "ccy": "USD",
-     "price_asof": "2026-12-24T19:28:07+00:00",
+     "price_asof": "2026-12-24T23:44:10+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7515,
      "value_sar": 9789.99
@@ -135,7 +135,7 @@
      "qty": 110.0,
      "price": 364.72,
      "ccy": "USD",
-     "price_asof": "2026-12-24T19:28:07+00:00",
+     "price_asof": "2026-12-24T23:44:10+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7515,
      "value_sar": 150507.18
@@ -146,7 +146,7 @@
      "qty": 52.0,
      "price": 100.37,
      "ccy": "USD",
-     "price_asof": "2026-12-24T19:28:07+00:00",
+     "price_asof": "2026-12-24T23:44:10+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.7515,
      "value_sar": 19579.98
@@ -1759,8 +1759,8 @@
   "COST": "2026-12-24",
   "NVDA": "2026-12-24",
   "LLY": "2026-12-24",
-  "UST3M": "2026-12-23",
-  "UST2Y": "2026-12-23",
-  "UST10Y": "2026-12-23"
+  "UST3M": "2026-12-24",
+  "UST2Y": "2026-12-24",
+  "UST10Y": "2026-12-24"
  }
 }
