@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-28T23:01:18+00:00",
+ "generated_at_utc": "2026-12-28T23:17:01+00:00",
  "start_capital_sar": 200000,
  "fx": {
   "rate": 3.753,
@@ -59,7 +59,7 @@
      "qty": 123.0,
      "price": 363.99,
      "ccy": "USD",
-     "price_asof": "2026-12-28T23:01:10+00:00",
+     "price_asof": "2026-12-28T23:16:49+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.753,
      "value_sar": 168024.7
@@ -70,7 +70,7 @@
      "qty": 52.0,
      "price": 100.37,
      "ccy": "USD",
-     "price_asof": "2026-12-28T23:01:10+00:00",
+     "price_asof": "2026-12-28T23:16:49+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.753,
      "value_sar": 19587.81
@@ -97,7 +97,7 @@
      "qty": 61.0,
      "price": 363.99,
      "ccy": "USD",
-     "price_asof": "2026-12-28T23:01:10+00:00",
+     "price_asof": "2026-12-28T23:16:49+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.753,
      "value_sar": 83329.32
@@ -108,7 +108,7 @@
      "qty": 26.0,
      "price": 100.37,
      "ccy": "USD",
-     "price_asof": "2026-12-28T23:01:10+00:00",
+     "price_asof": "2026-12-28T23:16:49+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.753,
      "value_sar": 9793.9
@@ -135,7 +135,7 @@
      "qty": 110.0,
      "price": 363.99,
      "ccy": "USD",
-     "price_asof": "2026-12-28T23:01:10+00:00",
+     "price_asof": "2026-12-28T23:16:49+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.753,
      "value_sar": 150265.99
@@ -146,7 +146,7 @@
      "qty": 52.0,
      "price": 100.37,
      "ccy": "USD",
-     "price_asof": "2026-12-28T23:01:10+00:00",
+     "price_asof": "2026-12-28T23:16:49+00:00",
      "price_source": "delayed quote (yahoo fast_info (delayed))",
      "fx": 3.753,
      "value_sar": 19587.81
